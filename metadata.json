@@ -1,0 +1,6 @@
+{
+  "name": "DORA 知识工程与访谈系统",
+  "description": "具有大厂高级感（AIDA Premium Light Style）的知识工程与 DORA 访谈系统，支持隐性经验萃取、本体联动、双栏多流访谈工作台以及全自动 2.5D/3D 拓扑星子结网终合动画。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
